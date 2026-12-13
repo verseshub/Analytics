@@ -1,0 +1,14 @@
+YUCH Analytics 1.0.0 — тестовая сборка; 13 декабря 2026.
+1 Title: NOT TESTED rendering (dashboard HTML present).
+2 Icons: PASS file generation; NOT TESTED browser/installed iPhone.
+3 Characters: N/A. 4 Start: N/A game; PASS server auth tests with mock identity.
+5 Difficulty: N/A. 6 Music: N/A. 7 Music toggle: N/A. 8 Effects: N/A.
+9 Animation/art: N/A. 10 Score: N/A game; PASS analytics SQL counts/dedup.
+11 Timer: N/A game. 12 Result: PASS local SQLite filters/counts.
+13 Restart/menu: N/A game; NOT TESTED browser controls.
+14 Regression: PASS syntax and mock integration; browser blocked by administrator.
+15 Update: N/A first release. 16 Offline: PASS local client queue; admin intentionally
+online-only; no private data cache; actual SW offline navigation NOT TESTED.
+17 Distribution: PASS Worker archive integrity and JS syntax, embedded manifest/icons;
+GitHub Pages game checker N/A: deployed directly as Cloudflare Worker, not static game.
+Cloudflare production Access and actual D1 binding NOT TESTED; user setup required.
